@@ -40,4 +40,8 @@ Phát lại tín hiệu âm thanh để đánh giá sự thay đổi chất lư�
 - Kết quả mô phỏng VHDL phù hợp với mô hình tham chiếu MATLAB trong giới hạn sai số lượng tử hóa.
 - Tín hiệu đầu ra có mức nhiễu giảm so với tín hiệu đầu vào.
 
+---------SỐ LIỆU-------------
+
+- Cả 2 file input_sample.txt và output_sample.txt đếu được lưu trong phần .sim
+
 
