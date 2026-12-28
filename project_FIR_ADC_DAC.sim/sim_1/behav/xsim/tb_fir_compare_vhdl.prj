@@ -1,0 +1,12 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../32tap-fir-fpga/32tap-fir-fpga/src/accu.vhd" \
+"../../../../../32tap-fir-fpga/32tap-fir-fpga/src/buff.vhd" \
+"../../../../../32tap-fir-fpga/32tap-fir-fpga/src/delay_line.vhd" \
+"../../../../../32tap-fir-fpga/32tap-fir-fpga/src/fir_base.vhd" \
+"../../../../../32tap-fir-fpga/32tap-fir-fpga/src/mult.vhd" \
+"../../../../../32tap-fir-fpga/32tap-fir-fpga/src/rom.vhd" \
+"../../../../project_FIR_ADC_DAC.srcs/sim_1/new/gg.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,11 @@
+0.7
+2020.2
+Jun 10 2021
+20:04:57
+D:/Vivado/Vivado Project/32tap-fir-fpga/32tap-fir-fpga/src/accu.vhd,1793429163,vhdl,,,,accu,,,,,,,,
+D:/Vivado/Vivado Project/32tap-fir-fpga/32tap-fir-fpga/src/buff.vhd,1793429163,vhdl,,,,buff,,,,,,,,
+D:/Vivado/Vivado Project/32tap-fir-fpga/32tap-fir-fpga/src/delay_line.vhd,1793429163,vhdl,,,,delay_line,,,,,,,,
+D:/Vivado/Vivado Project/32tap-fir-fpga/32tap-fir-fpga/src/fir_base.vhd,1798436415,vhdl,D:/Vivado/Vivado Project/project_FIR_ADC_DAC/project_FIR_ADC_DAC.srcs/sim_1/new/gg.vhd,,,fir_base,,,,,,,,
+D:/Vivado/Vivado Project/32tap-fir-fpga/32tap-fir-fpga/src/mult.vhd,1793429163,vhdl,,,,mult,,,,,,,,
+D:/Vivado/Vivado Project/32tap-fir-fpga/32tap-fir-fpga/src/rom.vhd,1793429163,vhdl,,,,rom,,,,,,,,
+D:/Vivado/Vivado Project/project_FIR_ADC_DAC/project_FIR_ADC_DAC.srcs/sim_1/new/gg.vhd,1793430737,vhdl,,,,tb_fir_compare,,,,,,,,
